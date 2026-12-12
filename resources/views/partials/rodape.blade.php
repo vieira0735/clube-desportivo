@@ -1,1 +1,1 @@
-<footer>Clube Desportivo · {{ date('Y') }}</footer>
+<footer>FC Barcelona · {{ date('Y') }}</footer>
