@@ -1,16 +1,27 @@
-body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f4; color: #1d2b22; }
-a { color: #176b3a; }
-nav { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 1rem 2rem; background: #14452a; color: #fff; }
-nav a { color: #fff; text-decoration: none; }
-nav a.ativo { border-bottom: 3px solid #f2c230; }
+:root {
+    --ouro: #EDBC00;
+    --azul: #004C99;
+    --grená: #A70042;
+    --branco: #FFFFFF;
+    --vermelho: #DB002C;
+    --amarelo: #FFEE00;
+}
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--branco); color: #1b1b2f; }
+a { color: var(--azul); }
+a:hover { color: var(--vermelho); }
+nav { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 1rem 2rem; color: var(--branco);
+      background: linear-gradient(90deg, var(--azul), var(--grená)); border-bottom: 4px solid var(--ouro); }
+nav a { color: var(--branco); text-decoration: none; }
+nav a.ativo { border-bottom: 3px solid var(--amarelo); }
 main { max-width: 960px; margin: 0 auto; padding: 1rem; }
-footer { text-align: center; padding: 2rem; color: #66736a; }
+footer { text-align: center; padding: 2rem; color: var(--branco); background: var(--azul); margin-top: 2rem; }
 .filtros { display: flex; flex-wrap: wrap; gap: .5rem; }
-.filtros a { padding: .4rem .8rem; border: 1px solid #176b3a; border-radius: 99px; text-decoration: none; }
-.filtros a.ativo { background: #176b3a; color: #fff; }
+.filtros a { padding: .4rem .8rem; border: 1px solid var(--azul); border-radius: 99px; text-decoration: none; }
+.filtros a.ativo { background: var(--grená); border-color: var(--grená); color: var(--branco); }
 .grelha { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
-.cartao { background: #fff; padding: 1rem; border-radius: 8px; border: 1px solid #dde3de; }
-.etiqueta { display: inline-block; padding: .2rem .6rem; border-radius: 4px; background: #e3efe7; }
-.destaque { background: #f2c230; }
+.cartao { background: var(--branco); padding: 1rem; border-radius: 8px; border: 1px solid var(--azul); border-top: 4px solid var(--grená); }
+.etiqueta { display: inline-block; padding: .2rem .6rem; border-radius: 4px; background: var(--azul); color: var(--branco); }
+.destaque { background: var(--amarelo); color: #1b1b2f; }
+h1 { color: var(--grená); }
 dt { font-weight: 700; }
 dd { margin: 0 0 .5rem; }
