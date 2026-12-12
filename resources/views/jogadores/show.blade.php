@@ -5,10 +5,11 @@
 @section('conteudo')
     <header class="ficha">
         <span class="numero-grande">{{ $jogador->numero }}</span>
-        <div>
-            <h1>{{ $jogador->nome }}</h1>
-            <x-etiqueta>{{ $jogador->posicao }}</x-etiqueta>
-        </div>
+            <div>
+                <h1>{{ $jogador->nome }}</h1>
+                <x-etiqueta>{{ $jogador->posicao }}</x-etiqueta>
+            </div>
+        <img class="foto-ficha" src="{{ $jogador->foto_url }}" alt="Foto de {{ $jogador->nome }}">
     </header>
 
     <dl>
