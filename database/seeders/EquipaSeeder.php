@@ -9,8 +9,8 @@ class EquipaSeeder extends Seeder
 {
     public function run(): void
     {
-        Equipa::create(['nome' => 'Seniores', 'escalao' => 'Sénior', 'treinador' => 'Rui Tavares']);
-        Equipa::create(['nome' => 'Juniores', 'escalao' => 'Sub-19', 'treinador' => 'Carla Mendes']);
-        Equipa::create(['nome' => 'Juvenis', 'escalao' => 'Sub-17', 'treinador' => 'Paulo Seixas']);
+        Equipa::create(['nome' => 'FC Barcelona', 'escalao' => 'Equipa principal', 'treinador' => 'Hansi Flick']);
+        Equipa::create(['nome' => 'Barça Atlètic', 'escalao' => 'Filial', 'treinador' => 'Por indicar']);
+        Equipa::create(['nome' => 'Juvenil A', 'escalao' => 'Sub-19', 'treinador' => 'Por indicar']);
     }
 }
