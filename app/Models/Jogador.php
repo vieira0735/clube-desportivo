@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 #[Table('jogadores')]
-#[Fillable(['equipa_id', 'nome', 'posicao', 'numero', 'data_nascimento', 'altura_cm', 'biografia'])]
+#[Fillable(['equipa_id', 'nome', 'nacionalidade', 'posicao', 'numero', 'data_nascimento', 'altura_cm', 'pe_preferido', 'jogos', 'golos', 'assistencias', 'golos_sofridos', 'biografia'])]
 class Jogador extends Model
 {
     protected function casts(): array
