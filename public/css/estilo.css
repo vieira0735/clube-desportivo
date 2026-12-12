@@ -18,7 +18,7 @@ a { color: var(--azul); text-underline-offset: 3px; }
 a:hover { color: var(--vermelho); }
 a:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
 
-nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 2rem; padding: .9rem 2rem;
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 2rem; padding: .9rem 2rem;
     background: var(--azul); border-bottom: 4px solid var(--ouro); }
 nav strong { margin-right: auto; font-family: var(--display); font-size: 1.6rem; font-weight: 700; color: var(--branco); }
 nav a { color: var(--branco); text-decoration: none; font-weight: 600; padding-bottom: 2px; border-bottom: 3px solid transparent; }
@@ -63,6 +63,10 @@ footer { margin-top: 3rem; padding: 1.5rem 2rem; text-align: center; background:
 .ficha h1 { margin: 0; color: var(--branco); }
 .ficha .etiqueta { color: var(--amarelo); font-size: 1.1rem; }
 .numero-grande { font-family: var(--display); font-size: 7rem; font-weight: 700; line-height: .9; color: var(--ouro); }
+
+.marca { display: flex; align-items: center; gap: .6rem; margin-right: auto; padding-bottom: 0; border-bottom: 0; }
+.marca img { height: 40px; width: auto; }
+.marca strong { margin-right: 0; }
 
 dl { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.5rem; max-width: 520px; margin: 0 0 1.5rem; }
 dt { font-weight: 700; color: var(--grena); }
